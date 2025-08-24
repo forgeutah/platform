@@ -1,0 +1,10 @@
+p, admin, *, *
+p, user, profile, read
+p, user, profile, update
+p, moderator, users, read
+p, moderator, users, update
+p, moderator, content, *
+
+g, alice@example.com, admin
+g, bob@example.com, moderator
+g, charlie@example.com, user

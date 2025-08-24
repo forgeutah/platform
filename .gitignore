@@ -1,0 +1,141 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go specific
+*.test
+*.out
+vendor/
+go.work
+go.work.sum
+
+# Build output
+/bin/
+/dist/
+/build/
+/forge-platform
+/auth-server
+/test-tui
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.html
+*.prof
+coverage.txt
+coverage.out
+
+# Dependency directories
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Debug
+debug
+__debug_bin
+*.log
+/tmp/
+
+# Data directories (local storage)
+/data/rbac/*.json
+!/data/rbac/.gitkeep
+
+# Config files with secrets
+config/local/
+config/*.local.*
+
+# Certificates
+*.pem
+*.key
+*.crt
+*.csr
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+.dockerignore.local
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+*.tfvars
+
+# ngrok
+ngrok.yml
+.ngrok2/
+
+# Auth server specific
+/sessions/
+/tokens/
+auth_policy_local.csv
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+*.rar
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node (if you add any web frontends)
+node_modules/
+npm-debug.log
+yarn-error.log
+.npm
+.yarn/
+
+# Python (for any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv
